@@ -2,7 +2,7 @@
 #include <utility>
 int main()
 {
-    int sw = 400, sh = 200;
+    int sw = 960, sh = 720;
     int n = sw * sh;
     float *b1 = new float[n]();
     float *b2 = new float[n]();
